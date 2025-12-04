@@ -1,0 +1,11 @@
+sena\model\Aprendiz.class
+sena\servlet\ProgramaServlet.class
+sena\dao\FichaDAO.class
+sena\servlet\FichaServlet.class
+sena\model\Programa.class
+sena\config\AppContextListener.class
+sena\dao\AprendizDAO.class
+sena\servlet\AprendizServlet.class
+sena\dao\ProgramaDAO.class
+sena\model\Ficha.class
+sena\dao\Conexion.class
